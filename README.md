@@ -1,5 +1,10 @@
 # RMDU-4301 / 4311 — 8-Port Reverse PoE Managed Switch & Router Unlock Guide
 
+> [!CAUTION]
+> **IMPORTANT DISCLAIMER**
+> 
+> This repository and its linked content are strictly for educational and research purposes. We do not support, promote, or encourage any illegal activities or Terms of Service violations. Modifying your ODU/IDU devices or firmware carries inherent risks, including voiding your warranty or permanently bricking your device. Proceed entirely at your own risk. The devices used for this research were obtained from the second-hand/scrap market and are not associated with any active official ISP subscription. We strongly discourage anyone from retaining or modifying equipment that is still under an active service agreement.
+
 <p align="center">
   <a href="https://github.com/dc-voltage"><img src="https://img.shields.io/badge/Developer-DC--Voltage%20Network-blue.svg?style=for-the-badge&logo=github" alt="DC-Voltage Network"></a>
   <a href="#hardware-specifications"><img src="https://img.shields.io/badge/Device-RMDU--4301%20%2F%204311-orange.svg?style=for-the-badge" alt="Device"></a>
